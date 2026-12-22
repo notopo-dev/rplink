@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rplink.com.br/sitemap.xml
